@@ -13,7 +13,7 @@ All Exceptions and Errors will be written to the KSP.log file when detected. Cac
 ## Exceptions
 
 ### Exception 1
-"Was not able to create the Telescope Control Menu object. You should try re-installing CactEye2 and ensure that old versions of CactEye are deleted."
+_**"Was not able to create the Telescope Control Menu object. You should try re-installing CactEye2 and ensure that old versions of CactEye are deleted."**_
 
 This is due to an error in bring up the CactEye menu when right clicking on the CactEye Optics module. This exception can be thrown for several reasons. 
 

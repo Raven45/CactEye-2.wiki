@@ -67,7 +67,7 @@ Exactly as the error message describes, if this error is seen in a log file then
 ### Logical Error 2
 _**"CameraBody.AddComponent returned null! If you do not have Visual Enhancements installed, then this error can be safely ignored."**_
 
-This is thrown when a specific function within the CactEye camera code returns null. This is usually because the player does have the Visual Enhancements mod installed, in which case the error can be ignored safely.
+This is thrown when a specific function within the CactEye camera code returns null. This is usually because the player does not have the Visual Enhancements mod installed, in which case the error can be ignored safely.
 
 A lot of the code related to this error are specific to the Unity game engine, and not the KSP API.
 

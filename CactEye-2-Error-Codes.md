@@ -8,3 +8,15 @@ Exceptions, such as a NullReferenceExceptions, happens when KSP/CactEye have not
 
 Errors are conditions which CactEye is design to specifically look for and attempt to correct. 
 
+All Exceptions and Errors will be written to the KSP.log file when detected. CactEye will always identify it's log entries with the prefix "CactEye 2:"
+
+## Exceptions
+
+### Exception 1
+"Was not able to create the Telescope Control Menu object. You should try re-installing CactEye2 and ensure that old versions of CactEye are deleted."
+
+This is due to an error in bring up the CactEye menu when right clicking on the CactEye Optics module. This exception can be thrown for several reasons. 
+
+1. CactEye is running on an incompatible version of KSP, such as a future release in which Squad has made changes to the KSP API.
+
+2. CactEye was not properly upgraded. When upgrading to a new version, the CactEye folder should be deleted.

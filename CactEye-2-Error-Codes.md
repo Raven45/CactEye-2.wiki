@@ -15,7 +15,7 @@ All Exceptions and Errors will be written to the KSP.log file when detected. Cac
 ### Exception 1
 _**"Was not able to create the Telescope Control Menu object. You should try re-installing CactEye2 and ensure that old versions of CactEye are deleted."**_
 
-This is due to an error in bring up the CactEye menu when right clicking on the CactEye Optics module. This exception can be thrown for several reasons. 
+This is due to an error in bringing up the CactEye menu when right clicking on the CactEye Optics module. This exception can be thrown for several reasons. 
 
 1. CactEye is running on an incompatible version of KSP, such as a future release in which Squad has made changes to the KSP API.
 
@@ -56,3 +56,24 @@ This is a very specific exception. This exception indicates tampering or corrupt
 1. Tampering of the config file by a player.
 
 2. A careless mistake made by a developer of CactEye, specifically with a CactEye update that adds a new processor type. 
+
+## Logical Errors
+
+### Logical Error 1
+_**"The Camera Object is null. The mod author needs to perform a code review."**_
+
+Exactly as the error message describes, if this error is seen in a log file then it means a developer needs to review and debug the code base. The camera object the message is referring to is a C# list of camera objects. If list is null, then it means that CactEye will not be able to produce an image in the CactEye GUI. Other exceptions and errors may be seen in the log file at different intervals, due to a null reference.
+
+### Logical Error 2
+_**"CameraBody.AddComponent returned null! If you do not have Visual Enhancements installed, then this error can be safely ignored."**_
+
+This is thrown when a specific function within the CactEye camera code returns null. This is usually because the player does have the Visual Enhancements mod installed, in which case the error can be ignored safely.
+
+A lot of the code related to this error are specific to the Unity game engine, and not the KSP API.
+
+### Logical Error 3
+_**"SkinStored is null!"**_
+
+If this error is ever seen, a likely symptom that will be seen with it is that when performing a science experiment unrelated to CactEye, the science dialogue will appear identical to that of the last CactEye experiment performed. 
+
+This is because CactEye stores change made to the science dialogue when performing a CactEye experiment for purpose of reverting it back to normal. If CactEye is unable to save the changes, then this error will be performed. A developer is needed to perform an update to the CactEye in order for this error to be resolved.

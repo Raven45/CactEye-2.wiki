@@ -36,3 +36,23 @@ When a player brings up the CactEye GUI, CactEye will search for any available g
 1. Incompatible version of KSP, such as a future release. Particularly if Squad has made any changes to the Reaction Wheel code.
 
 2. A regression bug; a bug caused by an update to the code and failure to properly test the changes.
+
+### Exception 4
+_**"An error occurred producing a science report!"**_
+
+This is a rather generic exception, and covers a whole range of problems. This exception is thrown when a player attempts to generate a science report with the science icon in the GUI. This exception will never be seen in sandbox mode; only career mode players will see this. Possible causes are:
+
+1. Incompatible version of KSP, specifically a version where changes were made to the Science system. 
+
+2. This could be thrown when CactEye is also loaded with another mod that makes changes to KSP's celestial bodies. If this is the case, the problem is not with CactEye, but rather the problem is caused by the mod that  made the celestial body changes.
+
+3. Tampering or corruption with the GameData/CactEye/Resources/ScienceRefs.cfg file.
+
+### Exception 5
+_**"Was not able to find Experiment with ExperimentID: "**_
+
+This is a very specific exception. This exception indicates tampering or corruption of the GameData/CactEye/Resources/ScienceRefs.cfg file. This is caused by:
+
+1. Tampering of the config file by a player.
+
+2. A careless mistake made by a developer of CactEye, specifically with a CactEye update that adds a new processor type. 

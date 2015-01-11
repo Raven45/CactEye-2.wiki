@@ -20,3 +20,19 @@ This is due to an error in bring up the CactEye menu when right clicking on the 
 1. CactEye is running on an incompatible version of KSP, such as a future release in which Squad has made changes to the KSP API.
 
 2. CactEye was not properly upgraded. When upgrading to a new version, the CactEye folder should be deleted.
+
+### Exception 2
+_**"Was not able to create the camera object."**_
+
+This is an exception that should never be seen. If this is seen, then there is a very serious problem with the CactEye code base, and CactEye would be in need of an update. It is possible to see this on an incompatible version of KSP, such as a future release, but this is unlikely.
+
+It is much more likely that if this exception is seen, then it's because changes were made to the CactEye camera object in the code, and proper testing was not performed to verify the functionality of the code.
+
+### Exception 3
+_**"Was not able to get a list of Reaction Wheels or Processors."**_
+
+When a player brings up the CactEye GUI, CactEye will search for any available gyroscopes and processors on the currently active craft. If something goes wrong while searching for those two types of parts, this exception will be thrown. Possible reasons are because:
+
+1. Incompatible version of KSP, such as a future release. Particularly if Squad has made any changes to the Reaction Wheel code.
+
+2. A regression bug; a bug caused by an update to the code and failure to properly test the changes.

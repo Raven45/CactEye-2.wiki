@@ -57,6 +57,11 @@ This is a very specific exception. This exception indicates tampering or corrupt
 
 2. A careless mistake made by a developer of CactEye, specifically with a CactEye update that adds a new processor type. 
 
+### Exception 6
+_**"Was not able to find the next processor, even though there is one. "**_
+
+Like most exceptions, this is an error that should never occur under normal operating conditions. Typically, if this exception is seen in a log file, then it means that a new processor type was implemented poorly in a feature update to CactEye, or, the CactEye installation files have become corrupted. In either case, it pays to completely delete KSP and all mods, and then reinstall KSP, CactEye, and then all of your favorite mods.
+
 ## Logical Errors
 
 ### Logical Error 1
